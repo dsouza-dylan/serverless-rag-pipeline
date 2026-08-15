@@ -1,0 +1,24 @@
+# dependencies
+python/
+
+# compiled
+__pycache__/
+*.pyc
+*.pyo
+
+# artifacts
+artifacts/
+models/
+
+# lambda layer zips
+layers/*.zip
+
+# personal files
+certificates/
+
+# test data
+data/*.pdf
+
+# env
+.env
+.env.*

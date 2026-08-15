@@ -1,0 +1,9 @@
+anthropic
+streamlit
+requests
+PyMuPDF
+langchain-core
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+numpy
